@@ -4,7 +4,9 @@ REST API інвентаризації на **Node.js / TypeScript / Express** з
 
 ![CI](https://github.com/YOUR_GITHUB_USERNAME/practice4_2/actions/workflows/test.yml/badge.svg)
 
-> Замініть `YOUR_GITHUB_USERNAME` у URL бейджа на ваш логін GitHub після публікації репозиторію.
+## Скрін результатів тестів 
+<img width="1105" height="1174" alt="зображення" src="https://github.com/user-attachments/assets/c5151dc9-0908-489b-972c-2cf4109b7cd8" />
+
 
 ## Можливості
 
