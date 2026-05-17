@@ -1,0 +1,15 @@
+/**
+ * КРОК 2 (Green) — мінімальна реалізація src/services/checkReorderNeeded.ts
+ *
+ * export async function checkReorderNeeded(productId: number) {
+ *   return {
+ *     productId,
+ *     reorderNeeded: true,
+ *     currentQuantity: 5,
+ *     reorderThreshold: 10,
+ *   };
+ * }
+ *
+ * Після цього тест RED пройде (хардкод). Замініть unit-тест на версію з БД
+ * (див. tests/unit/checkReorderNeeded.test.ts) і реалізуйте реальний запит.
+ */

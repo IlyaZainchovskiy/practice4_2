@@ -1,0 +1,18 @@
+/**
+ * КРОК 1 (Red) — скопіюйте як tests/unit/checkReorderNeeded.test.ts
+ * і закомітьте. Тест має падати: функція ще не існує.
+ */
+import { checkReorderNeeded } from '../../src/services/checkReorderNeeded';
+
+describe('checkReorderNeeded — RED', () => {
+  it('returns reorderNeeded=true when stock is at or below threshold', async () => {
+    const result = await checkReorderNeeded(1);
+
+    expect(result).toEqual({
+      productId: 1,
+      reorderNeeded: true,
+      currentQuantity: 5,
+      reorderThreshold: 10,
+    });
+  });
+});
