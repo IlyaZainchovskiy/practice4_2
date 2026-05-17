@@ -152,7 +152,3 @@ npm run dev
 │   └── setup.ts
 └── docs/TDD-CHECK-REORDER.md
 ```
-
-## Ліцензія
-
-Навчальний проєкт (професійна практика).
